@@ -1,0 +1,92 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.sublime-project
+.sublime-workspace
+
+# Flask
+instance/
+.webassets-cache
+
+# TensorFlow
+*.pb
+*.ckpt
+*.ckpt.meta
+*.ckpt.index
+*.ckpt.data
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Model files (optional - uncomment to exclude)
+# model/model.h5
+# model/*.h5
+
+# Dataset (optional - uncomment to exclude)
+# dataset/images/*
+# dataset/masks/*
+
+# Uploads
+uploads/*
+!uploads/.gitkeep
+
+# Logs
+*.log
+logs/
+
+# Cache files
+.cache/
+*.cache
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment variables
+.env
+.env.local
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
